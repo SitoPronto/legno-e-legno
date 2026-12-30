@@ -1,0 +1,29 @@
+{
+  "name": "Falegnameria Legno & Legno · Montalto di Castro",
+  "short_name": "Legno & Legno",
+  "description": "Restauro di finestre e persiane, serramenti in legno e arredamenti su misura. Montalto di Castro (VT).",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1e3ca",
+  "theme_color": "#dfc196",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
